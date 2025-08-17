@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "945552216320",
+    "project_id": "joyboruz-c9094",
+    "storage_bucket": "joyboruz-c9094.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:945552216320:android:4a529c1cf4cb83572f63e5",
+        "android_client_info": {
+          "package_name": "uz.mobildasturchi.joy_bor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1ancigZ8M2k5VzlnAvR2KI92kYnVOTI4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
